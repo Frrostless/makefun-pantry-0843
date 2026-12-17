@@ -1,22 +1,23 @@
-"""Midnight Pantry Rescue Recipe Card, revision 1: buttered egg noodles."""
+"""Midnight Pantry Rescue Recipe Card, revision 2: tuna melt."""
 
 import os
 
-CARD = """BUTTERED EGG NOODLES WITH BLACK PEPPER (10 MIN, SERVES 1)
-Ingredients: 100g dry egg noodles; 25g butter; 1 egg; 20g grated
-parmesan (or any hard cheese); 1 tsp cracked black pepper; salt;
-a pinch of chili flakes if you have them.
-1. Boil noodles in well-salted water 1 minute less than the packet
-says. Save 1 mug (250ml) of the cooking water, then drain.
-2. Melt butter in the same pan on low heat. Add pepper and chili;
-swirl 30 seconds until it smells warm and toasty.
-3. Add noodles plus 4 tbsp cooking water. Toss 1 minute until
-glossy and coated, not swimming.
-4. Off the heat, crack in the egg and toss fast for 30 seconds;
-the residual heat makes a silky sauce. Stir in parmesan.
-5. Taste, add salt, eat straight from the pan.
-PRO TIP: The mug of starchy water is the sauce — add it a spoon at
-a time so the noodles shine instead of clumping into a lump."""
+CARD = """CRISP TUNA MELT, MUSTARD-MAYO RATIO (12 MIN, SERVES 1)
+Ingredients: 1 tin tuna (145g), drained; 2 thick bread slices;
+40g grated cheddar; 2 tbsp mayo; 1 tsp Dijon mustard; 1 tsp lemon
+juice or vinegar; 1 tbsp finely chopped onion or pickle; black
+pepper; butter or oil for the pan.
+Ratio to remember: mayo : mustard : lemon = 6 : 1 : 1.
+1. Mash tuna with mayo, mustard, lemon, onion and plenty of
+pepper. It should hold together but still look chunky, not paste.
+2. Pile all the tuna on one slice, top with cheddar, cap with the
+second slice. Press down firmly with your palm.
+3. Butter the outside faces. Cook in a dry pan on medium-low,
+3 minutes per side, pressing once with a spatula.
+4. Done when both sides are deep golden and cheese pulls in
+strings at the cut. Rest 1 minute, slice diagonally.
+PRO TIP: Cheese goes on top of the tuna, never under it — melted
+cheese glues the filling to the bread so nothing slides out."""
 
 def main():
     out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
