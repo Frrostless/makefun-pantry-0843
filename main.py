@@ -1,23 +1,23 @@
-"""Midnight Pantry Rescue Recipe Card, revision 2: tuna melt."""
+"""Midnight Pantry Rescue Recipe Card, revision 3: black bean quesadillas."""
 
 import os
 
-CARD = """CRISP TUNA MELT, MUSTARD-MAYO RATIO (12 MIN, SERVES 1)
-Ingredients: 1 tin tuna (145g), drained; 2 thick bread slices;
-40g grated cheddar; 2 tbsp mayo; 1 tsp Dijon mustard; 1 tsp lemon
-juice or vinegar; 1 tbsp finely chopped onion or pickle; black
-pepper; butter or oil for the pan.
-Ratio to remember: mayo : mustard : lemon = 6 : 1 : 1.
-1. Mash tuna with mayo, mustard, lemon, onion and plenty of
-pepper. It should hold together but still look chunky, not paste.
-2. Pile all the tuna on one slice, top with cheddar, cap with the
-second slice. Press down firmly with your palm.
-3. Butter the outside faces. Cook in a dry pan on medium-low,
-3 minutes per side, pressing once with a spatula.
-4. Done when both sides are deep golden and cheese pulls in
-strings at the cut. Rest 1 minute, slice diagonally.
-PRO TIP: Cheese goes on top of the tuna, never under it — melted
-cheese glues the filling to the bread so nothing slides out."""
+CARD = """SMOKY BLACK BEAN QUESADILLAS (15 MIN, MAKES 2)
+Ingredients: 1 tin black beans (400g), drained; 2 large tortillas;
+80g grated cheese; 1 tsp smoked paprika; 1/2 tsp cumin; 1 garlic
+clove; 1 tbsp oil; juice of 1/2 lime; salt; hot sauce.
+Ratio: beans : cheese = 3 : 1 by weight, so it crisps, not leaks.
+1. Heat oil on medium. Add paprika, cumin, garlic; stir 20
+seconds until brick-red and fragrant — blooming, not burning.
+2. Add beans + 3 tbsp water. Mash half with a fork, leave half
+whole. Simmer 3 minutes until thick like refried beans. Salt,
+then lime juice off the heat.
+3. Spread beans over half of each tortilla, cheese on top, fold.
+Dry pan, medium heat, 2 minutes per side, pressing flat.
+4. Done when the shell is blistered and crisp enough to tap, and
+cheese stretches at the fold. Cut into wedges, hot sauce over.
+PRO TIP: Mash only half the beans — the paste glues the quesadilla
+shut; whole beans keep it from eating like baby food."""
 
 def main():
     out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
