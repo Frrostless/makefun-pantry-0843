@@ -1,23 +1,24 @@
-"""Midnight Pantry Rescue Recipe Card, revision 3: black bean quesadillas."""
+"""Midnight Pantry Rescue Recipe Card, revision 4: crispy rice egg bowl."""
 
 import os
 
-CARD = """SMOKY BLACK BEAN QUESADILLAS (15 MIN, MAKES 2)
-Ingredients: 1 tin black beans (400g), drained; 2 large tortillas;
-80g grated cheese; 1 tsp smoked paprika; 1/2 tsp cumin; 1 garlic
-clove; 1 tbsp oil; juice of 1/2 lime; salt; hot sauce.
-Ratio: beans : cheese = 3 : 1 by weight, so it crisps, not leaks.
-1. Heat oil on medium. Add paprika, cumin, garlic; stir 20
-seconds until brick-red and fragrant — blooming, not burning.
-2. Add beans + 3 tbsp water. Mash half with a fork, leave half
-whole. Simmer 3 minutes until thick like refried beans. Salt,
-then lime juice off the heat.
-3. Spread beans over half of each tortilla, cheese on top, fold.
-Dry pan, medium heat, 2 minutes per side, pressing flat.
-4. Done when the shell is blistered and crisp enough to tap, and
-cheese stretches at the fold. Cut into wedges, hot sauce over.
-PRO TIP: Mash only half the beans — the paste glues the quesadilla
-shut; whole beans keep it from eating like baby food."""
+CARD = """CRISPY RICE EGG BOWL, SOY-SESAME (12 MIN, SERVES 1)
+Ingredients: 250g cold cooked rice (leftover is best); 2 eggs;
+1 tbsp neutral oil; 2 spring onions or 1/2 onion, sliced; 1 cup
+frozen peas; sesame seeds if you have them.
+Sauce ratio soy : sesame oil : sugar : vinegar = 2 : 1 : 1 : 1
+(2 tbsp soy, 1 tbsp each of the rest). Stir until sugar dissolves.
+1. Heat oil in a wide pan on high until shimmering. Press rice
+into one flat layer. Do not stir for 3 full minutes.
+2. Flip in big slabs. The bottom should be golden and crisp
+enough to crackle. Add peas and onion, toss 1 minute.
+3. Push rice aside, crack eggs into the gap, scramble 30 seconds
+until just set and glossy, then fold through.
+4. Off heat, pour sauce around the pan edge so it sizzles, toss
+10 seconds. Sesame over the top. Eat with a spoon.
+PRO TIP: Cold, dry rice crisps; warm fresh rice steams. Spread
+leftover rice on a plate in the fridge and tomorrow's bowl is
+half made."""
 
 def main():
     out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
