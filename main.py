@@ -1,24 +1,24 @@
-"""Midnight Pantry Rescue Recipe Card, revision 4: crispy rice egg bowl."""
+"""Midnight Pantry Rescue Recipe Card, revision 5 (champion):
+chili-crisp peanut noodles."""
 
 import os
 
-CARD = """CRISPY RICE EGG BOWL, SOY-SESAME (12 MIN, SERVES 1)
-Ingredients: 250g cold cooked rice (leftover is best); 2 eggs;
-1 tbsp neutral oil; 2 spring onions or 1/2 onion, sliced; 1 cup
-frozen peas; sesame seeds if you have them.
-Sauce ratio soy : sesame oil : sugar : vinegar = 2 : 1 : 1 : 1
-(2 tbsp soy, 1 tbsp each of the rest). Stir until sugar dissolves.
-1. Heat oil in a wide pan on high until shimmering. Press rice
-into one flat layer. Do not stir for 3 full minutes.
-2. Flip in big slabs. The bottom should be golden and crisp
-enough to crackle. Add peas and onion, toss 1 minute.
-3. Push rice aside, crack eggs into the gap, scramble 30 seconds
-until just set and glossy, then fold through.
-4. Off heat, pour sauce around the pan edge so it sizzles, toss
-10 seconds. Sesame over the top. Eat with a spoon.
-PRO TIP: Cold, dry rice crisps; warm fresh rice steams. Spread
-leftover rice on a plate in the fridge and tomorrow's bowl is
-half made."""
+CARD = """CHILI-CRISP PEANUT NOODLES (10 MIN, SERVES 1)
+Ingredients: 100g dry noodles (any kind); 2 tbsp peanut butter;
+1 tbsp soy sauce; 1 tbsp black/rice vinegar; 1 tbsp chili crisp;
+1 tsp sugar; 1 garlic clove, grated; 1/2 cucumber, matchsticks.
+Sauce ratio peanut : soy : vinegar : chili = 2 : 1 : 1 : 1.
+1. Whisk peanut butter, soy, vinegar, sugar, garlic in your
+eating bowl. Too thick is correct — do not thin it yet.
+2. Boil noodles 1 minute less than the packet says. Whisk 6 tbsp
+hot cooking water into the bowl a spoon at a time: the sauce
+turns glossy and pours like double cream.
+3. Drain, drop noodles in, toss 30 seconds until every strand
+shines. Chili crisp over the top; don't stir it in.
+4. Cucumber on top: cold crunch against hot, rich noodles.
+PRO TIP: Bloom the chili crisp in 1 tbsp hot noodle water first —
+heat wakes the Sichuan pepper so it tingles instead of just
+burning, and it spreads evenly instead of pooling in one bite."""
 
 def main():
     out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")

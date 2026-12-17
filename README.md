@@ -9,7 +9,7 @@ characters: ingredients, exact ratios, a step-by-step method and
 one pro tip. Five dishes from a ten-candidate pool are committed
 as successive revisions, champion last.
 
-Current revision: 1 (buttered egg noodles).
+Current revision: 5 (chili-crisp peanut noodles, 944 characters).
 
 ## Run it
 
