@@ -13,8 +13,8 @@ Ratio: 100g potato : 1 egg : 1 tbsp oil.
 1/2 tsp salt, lid on, 8 min, stir twice, until a slice bends
 without snapping and edges look translucent, not brown.
 2. Whisk eggs, rest of salt, paprika. Tip hot potatoes in,
-stir once, rest 2 min: eggs start setting round every slice,
-which is what holds the wedges together.
+stir once, rest 2 min: eggs set round every slice and
+hold the wedges together.
 3. Same pan, 1 tsp oil, medium-low. Pour all back, shake
 level, lid on, 3 min until edges set and centre wobbles
 like set custard.
