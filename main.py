@@ -7,7 +7,7 @@ import os
 CARD = """1-PAN SPANISH TORTILLA (12 MIN, SERVES 1-2, NO FLIP PANIC)
 Ingredients: 3 potatoes (400g), sliced 3mm; 1 onion, thin
 half-moons; 4 eggs; 4 tbsp olive oil; 1 tsp salt; 1/2 tsp
-smoked paprika; bread or hot sauce, to serve.
+smoked paprika; bread, to serve.
 Ratio: 100g potato : 1 egg : 1 tbsp oil.
 1. Oil in a 20cm nonstick pan, medium heat. Potato, onion,
 1/2 tsp salt, lid on, 8 min, stir twice, until a slice bends
@@ -22,7 +22,7 @@ like set custard.
 2 min. Golden outside, soft jammy middle, sweet onion.
 PRO TIP: Never brown the potatoes. Pale oil-poached slices
 stay silky and cut clean; browned ones turn leathery and
-crumble. Flip-shy? Finish under a hot grill 90 seconds."""
+crumble. Flip-shy? Grill 90 seconds instead."""
 
 def main():
     out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
